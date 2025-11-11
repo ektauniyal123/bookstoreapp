@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Story book",
+    "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+    "price": 0,
+    "category": "free",
+    "image": "https://www.freepik.com/free-photo/pnga-stack-books-isolated-white-background_297205761.htm"
+  },
+  {
+    "id": 2,
+    "name": "Comedy book",
+    "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+    "price": 1050,
+    "category": "Comedy",
+    "image": "https://www.freepik.com/free-photo/pnga-stack-books-isolated-white-background_297205761.htm"
+  },
+  {
+    "id": 3,
+    "name": "Sports book",
+    "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+    "price": 1800,
+    "category": "Sports",
+    "image": "https://www.freepik.com/free-photo/pnga-stack-books-isolated-white-background_297205761.htm"
+  },
+  {
+    "id": 4,
+    "name": "Bhagwat Gita book",
+    "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+    "price": 1100,
+    "category": "Religious",
+    "image": "https://www.freepik.com/free-photo/pnga-stack-books-isolated-white-background_297205761.htm"
+  },
+  {
+    "id": 5,
+    "name": "Secular book",
+    "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+    "price": 900,
+    "category": "Secular",
+    "image": "https://www.freepik.com/free-photo/pnga-stack-books-isolated-white-background_297205761.htm"
+  },
+  {
+    "id": 6,
+    "name": "English Speaking book",
+    "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+    "price": 600,
+    "category": "English Language",
+    "image": "https://www.freepik.com/free-photo/pnga-stack-books-isolated-white-background_297205761.htm"
+  },
+  {
+    "id": 7,
+    "name": "Quiz book",
+    "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+    "price": 1000,
+    "category": "Quiz",
+    "image": "https://www.freepik.com/free-photo/pnga-stack-books-isolated-white-background_297205761.htm"
+  },
+  {
+    "id": 8,
+    "name": "Recipies book",
+    "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+    "price": 1000,
+    "category": "Recipie",
+    "image": "https://www.freepik.com/free-photo/pnga-stack-books-isolated-white-background_297205761.htm"
+  },
+  {
+    "id": 9,
+    "name": "Poetry book",
+    "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+    "price": 1200,
+    "category": "Poetry",
+    "image": "https://www.freepik.com/free-photo/pnga-stack-books-isolated-white-background_297205761.htm"
+  },
+  {
+    "id": 10,
+    "name": "Horror book",
+    "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+    "price": 800,
+    "category": "Horror",
+    "image": "https://www.freepik.com/free-photo/pnga-stack-books-isolated-white-background_297205761.htm"
+  },
+  {
+    "id": 11,
+    "name": "Music book",
+    "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+    "price": 500,
+    "category": "Music",
+    "image": "https://www.freepik.com/free-photo/pnga-stack-books-isolated-white-background_297205761.htm"
+  }
+]
